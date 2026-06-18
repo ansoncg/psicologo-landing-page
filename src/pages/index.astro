@@ -1,0 +1,38 @@
+---
+import About from "@components/About.astro";
+import Approach from "@components/Approach.astro";
+import Contact from "@components/Contact.astro";
+import FAQ from "@components/FAQ.astro";
+import Footer from "@components/Footer.astro";
+import Header from "@components/Header.astro";
+import Hero from "@components/Hero.astro";
+import HowItWorks from "@components/HowItWorks.astro";
+import Services from "@components/Services.astro";
+import BaseLayout from "@layouts/BaseLayout.astro";
+import content from "@lib/content";
+
+const basePath = import.meta.env.BASE_URL.endsWith("/")
+  ? import.meta.env.BASE_URL
+  : `${import.meta.env.BASE_URL}/`;
+const withBase = (path: string) => {
+  if (/^https?:\/\//.test(path)) return path;
+  return `${basePath}${path.replace(/^\/+/, "")}`;
+};
+
+const canonicalUrl = content.metadata.baseUrl;
+const ogImageUrl = new URL(withBase(content.metadata.ogImage), content.metadata.baseUrl).toString();
+---
+
+<BaseLayout content={content} canonicalUrl={canonicalUrl} ogImageUrl={ogImageUrl}>
+  <Header professional={content.professional} navigation={content.navigation} />
+  <main>
+    <Hero hero={content.hero} professional={content.professional} imageSrc={withBase(content.hero.image)} />
+    <About about={content.about} imageSrc={withBase(content.about.image)} />
+    <Services services={content.services} />
+    <HowItWorks howItWorks={content.howItWorks} />
+    <Approach approach={content.approach} />
+    <FAQ faq={content.faq} />
+    <Contact contact={content.contact} />
+  </main>
+  <Footer professional={content.professional} footer={content.footer} />
+</BaseLayout>

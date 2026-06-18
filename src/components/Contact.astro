@@ -1,0 +1,42 @@
+---
+import type { SiteContent } from "@lib/content";
+
+interface Props {
+  contact: SiteContent["contact"];
+}
+
+const { contact } = Astro.props;
+---
+
+<section class="section contact-section" id="contato" aria-labelledby="contato-title">
+  <div class="container contact-grid">
+    <div>
+      <p class="section-kicker">Contato</p>
+      <h2 id="contato-title">{contact.title}</h2>
+      <p class="section-lead">{contact.description}</p>
+    </div>
+
+    <address class="contact-card">
+      <a class="contact-item primary-contact" href={contact.whatsapp.href}>
+        <span>{contact.whatsapp.label}</span>
+        <strong>{contact.whatsapp.value}</strong>
+      </a>
+      <a class="contact-item" href={contact.email.href}>
+        <span>{contact.email.label}</span>
+        <strong>{contact.email.value}</strong>
+      </a>
+      <div class="contact-item">
+        <span>{contact.location.label}</span>
+        <strong>{contact.location.value}</strong>
+      </div>
+      {
+        contact.instagram && (
+          <a class="contact-item" href={contact.instagram.href}>
+            <span>{contact.instagram.label}</span>
+            <strong>{contact.instagram.value}</strong>
+          </a>
+        )
+      }
+    </address>
+  </div>
+</section>

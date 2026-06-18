@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 540" role="img" aria-labelledby="title desc">
+  <title id="title">Consultorio placeholder</title>
+  <desc id="desc">Ilustracao abstrata de uma sala calma para substituir por imagem de consultorio.</desc>
+  <rect width="720" height="540" fill="#eee8df"/>
+  <rect x="70" y="80" width="270" height="330" rx="8" fill="#fbfaf7"/>
+  <rect x="390" y="150" width="230" height="210" rx="8" fill="#d7c8b8"/>
+  <rect x="410" y="180" width="190" height="28" rx="14" fill="#53685b" opacity=".74"/>
+  <rect x="410" y="232" width="148" height="24" rx="12" fill="#b7896f" opacity=".72"/>
+  <rect x="410" y="284" width="170" height="24" rx="12" fill="#53685b" opacity=".42"/>
+  <path d="M92 410h548v52H92z" fill="#c9ad98"/>
+  <path d="M116 150h184v210H116z" fill="#d8cabc"/>
+  <circle cx="208" cy="242" r="54" fill="#53685b" opacity=".6"/>
+  <rect x="36" y="36" width="648" height="468" rx="8" fill="none" stroke="#ffffff" stroke-width="4" opacity=".62"/>
+</svg>

@@ -1,0 +1,123 @@
+# Main editable content file.
+# Most text, links, repeated cards, and contact details on the page come from this file.
+# For routine content changes, edit this file only and keep the Astro/CSS files unchanged.
+
+metadata:
+  name: "Nome do Psicologo"
+  title: "Nome do Psicologo | Psicologo Clinico"
+  description: "Pagina profissional estatica de um psicologo, com informacoes sobre atendimento, abordagem e contato."
+  language: "pt-BR"
+  baseUrl: "https://ansoncg.github.io/psicologo-landing-page"
+  ogImage: "/images/og-placeholder.svg"
+
+professional:
+  fullName: "Dr. Nome Sobrenome"
+  role: "Psicologo Clinico"
+  crp: "CRP 00/000000"
+  city: "Cidade, UF"
+  modality: "Atendimento online e presencial"
+
+navigation:
+  - label: "Sobre"
+    href: "#sobre"
+  - label: "Atendimento"
+    href: "#atendimento"
+  - label: "Como funciona"
+    href: "#como-funciona"
+  - label: "Abordagem"
+    href: "#abordagem"
+  - label: "FAQ"
+    href: "#faq"
+  - label: "Contato"
+    href: "#contato"
+
+hero:
+  eyebrow: "Psicologia clinica para adultos"
+  title: "Um espaco de escuta profissional, acolhedor e etico."
+  description: "Placeholder de apresentacao para explicar, em linguagem simples, como o atendimento psicologico pode ajudar a pessoa a compreender sua historia, seus vinculos e seus desafios atuais."
+  ctaLabel: "Entrar em contato"
+  ctaHref: "#contato"
+  secondaryLabel: "Conhecer atendimento"
+  secondaryHref: "#atendimento"
+  image: "/images/portrait-placeholder.svg"
+  imageAlt: "Retrato placeholder do profissional"
+
+about:
+  title: "Sobre o profissional"
+  biography: "Texto placeholder para uma breve biografia profissional. Use este espaco para apresentar trajetoria, experiencia clinica e forma de trabalho de maneira objetiva, sem promessas de resultado."
+  formationTitle: "Formacao"
+  formation:
+    - "Graduacao em Psicologia - Instituicao placeholder"
+    - "Especializacao ou curso de aprimoramento - Placeholder"
+    - "Participacao em estudos, supervisoes e educacao continuada"
+  approachTitle: "Atuacao clinica"
+  approach: "Texto placeholder sobre a atuacao clinica, destacando cuidado, sigilo, escuta qualificada e construcao conjunta do processo terapeutico."
+  image: "/images/office-placeholder.svg"
+  imageAlt: "Consultorio placeholder com ambiente calmo"
+
+services:
+  title: "Atendimento"
+  description: "Modalidades de atendimento apresentadas como placeholders para serem ajustadas conforme a pratica profissional."
+  items:
+    - title: "Psicoterapia individual"
+      description: "Atendimento individual para adultos, com escuta clinica e acompanhamento regular conforme a necessidade de cada pessoa."
+    - title: "Atendimento online"
+      description: "Sessoes por videochamada em ambiente reservado, seguindo criterios eticos e tecnicos da pratica psicologica."
+    - title: "Atendimento presencial"
+      description: "Sessoes em consultorio, em endereco a ser informado, com horario combinado previamente."
+
+howItWorks:
+  title: "Como funciona"
+  description: "Informacoes praticas para orientar o primeiro contato e o inicio do acompanhamento."
+  items:
+    - title: "Duracao da sessao"
+      description: "Placeholder: sessoes com duracao aproximada de 50 minutos."
+    - title: "Frequencia"
+      description: "Placeholder: a frequencia costuma ser combinada a partir da avaliacao inicial."
+    - title: "Online ou presencial"
+      description: "Placeholder: modalidades disponiveis conforme agenda, cidade e necessidade do atendimento."
+    - title: "Primeiro contato"
+      description: "Placeholder: envie uma mensagem para verificar horarios, valores e modalidade disponivel."
+
+approach:
+  title: "Abordagem"
+  description: "Texto placeholder para explicar a abordagem terapeutica em linguagem acessivel. Descreva o modo de trabalho, a importancia da escuta, do vinculo terapeutico e da compreensao singular de cada historia, evitando termos excessivamente tecnicos ou promessas clinicas."
+  highlights:
+    - "Escuta qualificada e sigilo profissional"
+    - "Processo construido de forma gradual"
+    - "Cuidado com a singularidade de cada pessoa"
+
+faq:
+  title: "Perguntas frequentes"
+  items:
+    - question: "Como agendar uma primeira conversa?"
+      answer: "Placeholder: o agendamento pode ser iniciado pelo WhatsApp ou email informados na pagina."
+    - question: "O atendimento online e permitido?"
+      answer: "Placeholder: o atendimento online pode ser realizado quando adequado e conforme as normas profissionais vigentes."
+    - question: "Qual e o valor da sessao?"
+      answer: "Placeholder: valores e formas de pagamento devem ser conversados diretamente no primeiro contato."
+    - question: "A terapia tem duracao definida?"
+      answer: "Placeholder: a duracao do processo varia conforme objetivos, contexto e andamento do acompanhamento."
+
+contact:
+  title: "Contato"
+  description: "Entre em contato para verificar disponibilidade de horarios e modalidades de atendimento."
+  whatsapp:
+    label: "WhatsApp"
+    value: "+55 00 00000-0000"
+    href: "https://wa.me/5500000000000"
+  email:
+    label: "Email"
+    value: "contato@placeholder.com"
+    href: "mailto:contato@placeholder.com"
+  location:
+    label: "Localizacao"
+    value: "Cidade, UF"
+  instagram:
+    label: "Instagram"
+    value: "@placeholder"
+    href: "https://instagram.com/placeholder"
+
+footer:
+  privacyNote: "Este site nao coleta dados pessoais, nao usa cookies de rastreamento e nao possui formulario de contato."
+  copyright: "Todos os direitos reservados."

@@ -1,0 +1,41 @@
+---
+import type { SiteContent } from "@lib/content";
+
+interface Props {
+  hero: SiteContent["hero"];
+  professional: SiteContent["professional"];
+  imageSrc: string;
+}
+
+const { hero, professional, imageSrc } = Astro.props;
+---
+
+<section class="hero section" id="inicio" aria-labelledby="hero-title">
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow">{hero.eyebrow}</p>
+      <h1 id="hero-title">{professional.fullName}</h1>
+      <p class="hero-role">{professional.role} · {professional.crp}</p>
+      <p class="hero-title">{hero.title}</p>
+      <p class="lead">{hero.description}</p>
+      <div class="action-row">
+        <a class="button" href={hero.ctaHref}>{hero.ctaLabel}</a>
+        <a class="text-link" href={hero.secondaryHref}>{hero.secondaryLabel}</a>
+      </div>
+      <dl class="hero-facts" aria-label="Informacoes profissionais">
+        <div>
+          <dt>Cidade</dt>
+          <dd>{professional.city}</dd>
+        </div>
+        <div>
+          <dt>Modalidade</dt>
+          <dd>{professional.modality}</dd>
+        </div>
+      </dl>
+    </div>
+
+    <figure class="portrait-frame">
+      <img src={imageSrc} alt={hero.imageAlt} width="720" height="860" />
+    </figure>
+  </div>
+</section>

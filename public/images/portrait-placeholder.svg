@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 860" role="img" aria-labelledby="title desc">
+  <title id="title">Retrato profissional placeholder</title>
+  <desc id="desc">Ilustracao abstrata de retrato para substituir por foto profissional.</desc>
+  <rect width="720" height="860" fill="#e7ded4"/>
+  <circle cx="360" cy="280" r="122" fill="#c9ad98"/>
+  <path d="M154 760c36-174 128-260 206-260s170 86 206 260z" fill="#53685b"/>
+  <path d="M122 142c58-54 133-82 220-82 126 0 228 54 306 162v638H122z" fill="#f4efe8" opacity=".28"/>
+  <path d="M246 264c46-86 111-129 194-129 67 0 119 25 156 76-34-84-111-139-218-139-119 0-202 64-248 193z" fill="#b7896f" opacity=".65"/>
+  <rect x="72" y="72" width="576" height="716" rx="8" fill="none" stroke="#ffffff" stroke-width="4" opacity=".58"/>
+</svg>

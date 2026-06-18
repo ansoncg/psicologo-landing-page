@@ -1,0 +1,20 @@
+---
+import type { SiteContent } from "@lib/content";
+
+interface Props {
+  approach: SiteContent["approach"];
+}
+
+const { approach } = Astro.props;
+---
+
+<section class="section" id="abordagem" aria-labelledby="abordagem-title">
+  <div class="container narrow">
+    <p class="section-kicker">Abordagem</p>
+    <h2 id="abordagem-title">{approach.title}</h2>
+    <p class="section-lead">{approach.description}</p>
+    <ul class="pill-list" aria-label="Destaques da abordagem">
+      {approach.highlights.map((item) => <li>{item}</li>)}
+    </ul>
+  </div>
+</section>

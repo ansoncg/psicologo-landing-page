@@ -1,0 +1,37 @@
+---
+import "../styles/global.css";
+import type { SiteContent } from "@lib/content";
+
+interface Props {
+  content: SiteContent;
+  canonicalUrl: string;
+  ogImageUrl: string;
+}
+
+const { content, canonicalUrl, ogImageUrl } = Astro.props;
+---
+
+<!doctype html>
+<html lang={content.metadata.language}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{content.metadata.title}</title>
+    <meta name="description" content={content.metadata.description} />
+    <link rel="canonical" href={canonicalUrl} />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content={content.metadata.language.replace("-", "_")} />
+    <meta property="og:title" content={content.metadata.title} />
+    <meta property="og:description" content={content.metadata.description} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:image" content={ogImageUrl} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={content.metadata.title} />
+    <meta name="twitter:description" content={content.metadata.description} />
+    <meta name="twitter:image" content={ogImageUrl} />
+    <meta name="theme-color" content="#f7f2ea" />
+  </head>
+  <body>
+    <slot />
+  </body>
+</html>

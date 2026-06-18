@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Imagem social placeholder</title>
+  <desc id="desc">Imagem placeholder para compartilhamento social.</desc>
+  <rect width="1200" height="630" fill="#fbfaf7"/>
+  <rect x="76" y="76" width="1048" height="478" rx="8" fill="#f1ede5"/>
+  <circle cx="924" cy="315" r="138" fill="#c9ad98"/>
+  <path d="M188 235h485v42H188z" fill="#35483d"/>
+  <path d="M188 312h398v30H188z" fill="#53685b"/>
+  <path d="M188 375h520v26H188z" fill="#b7896f"/>
+  <path d="M784 494c22-104 77-156 140-156s118 52 140 156z" fill="#53685b"/>
+</svg>

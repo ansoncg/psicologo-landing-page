@@ -1,0 +1,30 @@
+---
+import type { SiteContent } from "@lib/content";
+
+interface Props {
+  services: SiteContent["services"];
+}
+
+const { services } = Astro.props;
+---
+
+<section class="section" id="atendimento" aria-labelledby="atendimento-title">
+  <div class="container">
+    <div class="section-heading">
+      <p class="section-kicker">Atendimento</p>
+      <h2 id="atendimento-title">{services.title}</h2>
+      <p>{services.description}</p>
+    </div>
+
+    <div class="card-grid">
+      {
+        services.items.map((service) => (
+          <article class="service-card">
+            <h3>{service.title}</h3>
+            <p>{service.description}</p>
+          </article>
+        ))
+      }
+    </div>
+  </div>
+</section>
